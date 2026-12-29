@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the version and link to the original document review."
+type: dataset
+title: "Speech reduction claims in 30 office phone booth documents"
+authors:
+  - name: "Prooffie Research"
+version: 1.0.0
+date-released: 2026-12-29
+license: CC-BY-4.0
+url: "https://prooffie.com/research/pod-acoustics"
